@@ -1,5 +1,19 @@
 - name: ping the server
-  hosts: _roboshop_frontend
-  tasks: 
-  - name: ping the server
-    ping: 
+  hosts: roboshop_frontend
+  tasks:
+    - name: ping the server
+      ping:
+
+    - name: print Hi
+      debug:
+        msg: "Hi"
+
+    - name: install nginx
+      dnf:
+        name: nginx
+        state: present
+
+    - name: start nginx
+      service:
+        state: started
+        name: nginx
