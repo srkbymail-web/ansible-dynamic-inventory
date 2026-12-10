@@ -12,6 +12,5 @@ hostnames:
   - private-ip-address
 
 keyed_groups:
-  - key: tags.Name  
-
+  - key: tags.Name
   # instances have tags and named as roboshop-frontent so it will take that as group name
