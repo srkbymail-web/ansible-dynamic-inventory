@@ -14,4 +14,4 @@ hostnames:
 keyed_groups:
   - key: tags.Name  
 
-  # instances have tags and nemed as roboshop-frontent so it will take that as group name
+  # instances have tags and named as roboshop-frontent so it will take that as group name
