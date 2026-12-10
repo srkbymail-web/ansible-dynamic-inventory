@@ -5,10 +5,13 @@ regions:
 
 filters:
   instance-state-name: running
-  tag:Name: roboshop-ansible
+  tag:Name: roboshop-frontend
+  # to execute this need to create instances first and name tem as roboshop-frontend
 
 hostnames:
   - private-ip-address
 
 keyed_groups:
   - key: tags.Name  
+
+  # instances have tags and nemed as roboshop-frontent so it will take that as group name
